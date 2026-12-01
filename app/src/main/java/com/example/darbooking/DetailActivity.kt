@@ -6,6 +6,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import android.content.Intent
 
 class DetailActivity : AppCompatActivity() {
 
@@ -42,9 +43,10 @@ class DetailActivity : AppCompatActivity() {
         findViewById<TextView>(R.id.tvDetailDescription).text = maison.description
         findViewById<TextView>(R.id.tvDetailPrix).text = "${maison.prix} DT / nuit"
 
-        // Provisoire : la réservation arrive à l'étape 4
         findViewById<Button>(R.id.btnReserver).setOnClickListener {
-            Toast.makeText(this, "La réservation arrive à l'étape 4", Toast.LENGTH_SHORT).show()
+            val intent = Intent(this, ReservationActivity::class.java)
+            intent.putExtra("MAISON", maison)
+            startActivity(intent)
         }
     }
 
