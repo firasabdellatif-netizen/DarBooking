@@ -2,6 +2,7 @@ package com.example.darbooking
 
 import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
 import android.widget.ListView
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
@@ -17,11 +18,14 @@ class MainActivity : AppCompatActivity() {
         val user = prefs.getString("CURRENT_USER", "voyageur")
         findViewById<TextView>(R.id.tvWelcome).text = "Bonjour, $user"
 
+        findViewById<Button>(R.id.btnMesReservations).setOnClickListener {
+            startActivity(Intent(this, MesReservationsActivity::class.java))
+        }
+
         val maisons = lireMaisonsDepuisJSON()
         val listView = findViewById<ListView>(R.id.listViewMaisons)
         listView.adapter = MaisonAdapter(this, maisons)
 
-        // Ouvrir le détail en envoyant la maison cliquée
         listView.setOnItemClickListener { _, _, position, _ ->
             val intent = Intent(this, DetailActivity::class.java)
             intent.putExtra("MAISON", maisons[position])
