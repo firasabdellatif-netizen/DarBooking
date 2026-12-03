@@ -2,7 +2,7 @@
 
 Application Android (Kotlin) permettant à un voyageur de parcourir des maisons de vacances en Tunisie, de consulter une fiche détaillée, de choisir ses dates et de réserver. L'application fonctionne **sans serveur** : les maisons viennent d'un fichier JSON, les réservations sont stockées dans SQLite et le paiement est simulé.
 
-**Auteur** : Firas Abdellatif - GTIC L3C
+**Auteur** : Firas Abdellatif - [Ta classe / ton module]
 
 **Dépôt** : https://github.com/firasabdellatif-netizen/DarBooking
 
@@ -14,20 +14,6 @@ Application Android (Kotlin) permettant à un voyageur de parcourir des maisons 
 - Réservation : dates d'arrivée et de départ, nombre de voyageurs, total calculé (nuits × prix)
 - « Mes réservations » : liste lue en base, annulation avec confirmation, message si la liste est vide
 - Profil : initiale, nom, nombre de réservations, déconnexion
-
-## Traces techniques
-
-**Logs LIFECYCLE (Logcat)**
-
-![Logcat](captures/10_logcat_lifecycle.png)
-
-**Table `reservations` (Database Inspector)**
-
-![Base de données](captures/11_database_inspector.png)
-
-**Environnement de développement (Android Studio + émulateur)**
-
-![Android Studio](captures/12_emulateur_github.png)
 
 ## Technologies
 
@@ -87,9 +73,9 @@ N'importe quel nom d'utilisateur permet de se connecter : il n'y a pas de serveu
 
 | Compétence | Où la voir |
 |---|---|
-| AC1 UI/UX | Layouts XML dans `res/layout`, `item_maison.xml`, captures des écrans, thème orange (`themes.xml`) |
+| AC1 UI/UX | Layouts XML dans `res/layout`, `item_maison.xml`, thème orange (`themes.xml`) |
 | AC2 Logique Kotlin | Activities, Intents avec `putExtra`, adaptateurs, validation des dates, logs LIFECYCLE (`BaseActivity`) |
-| AC3 Persistance | SharedPreferences (`LoginActivity`), `maisons.json`, SQLite (`DBHelper`), capture du Database Inspector |
+| AC3 Persistance | SharedPreferences (`LoginActivity`), `maisons.json`, SQLite (`DBHelper`) |
 | AC4 Outillage | Android Studio + émulateur, historique des commits sur GitHub, ce README |
 
 ## Historique du projet
