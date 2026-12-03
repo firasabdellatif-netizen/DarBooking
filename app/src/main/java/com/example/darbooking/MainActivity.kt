@@ -5,10 +5,9 @@ import android.os.Bundle
 import android.widget.Button
 import android.widget.ListView
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
 import org.json.JSONObject
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -20,6 +19,10 @@ class MainActivity : AppCompatActivity() {
 
         findViewById<Button>(R.id.btnMesReservations).setOnClickListener {
             startActivity(Intent(this, MesReservationsActivity::class.java))
+        }
+
+        findViewById<Button>(R.id.btnProfil).setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
         }
 
         val maisons = lireMaisonsDepuisJSON()
