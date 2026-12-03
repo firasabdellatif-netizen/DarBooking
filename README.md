@@ -15,21 +15,7 @@ Application Android (Kotlin) permettant à un voyageur de parcourir des maisons 
 - « Mes réservations » : liste lue en base, annulation avec confirmation, message si la liste est vide
 - Profil : initiale, nom, nombre de réservations, déconnexion
 
-## Captures d'écran
-
-| Connexion |  Catalogue |
-|---|---|---|
-| ![Login](captures/01_login.png) |  ![Liste](captures/03_liste_maisons.png) |
-
-| Détail | Réservation | Mes réservations |
-|---|---|---|
-| ![Détail](captures/04_detail.png) | ![Réservation](captures/05_reservation.png) | ![Réservations](captures/06_mes_reservations.png) |
-
-| Annulation | Liste vide | Profil |
-|---|---|---|
-| ![Annulation](captures/07_annulation.png) | ![Vide](captures/08_liste_vide.png) | ![Profil](captures/09_profil.png) |
-
-### Traces techniques
+## Traces techniques
 
 **Logs LIFECYCLE (Logcat)**
 
